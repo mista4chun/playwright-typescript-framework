@@ -1,0 +1,32 @@
+{
+    "content_type": "application/json",
+    "accept": "application/json",
+    "booking_id": 2,
+    "create_booking": {
+        "firstname": "Jerry",
+        "lastname": "Praise",
+        "totalprice": 150,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2024-01-01",
+            "checkout": "2024-01-10"
+        },
+        "additionalneeds": "Lunch"
+    },
+    "update_booking": {
+        "firstname": "Jonathan",
+        "lastname": "Frazier",
+        "totalprice": 250,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2024-01-01",
+            "checkout": "2024-01-10"
+        },
+        "additionalneeds": "dinner"
+    },
+    "partial_update_booking": {
+        "firstname": "James",
+        "lastname": "Funny"
+   
+    }
+}

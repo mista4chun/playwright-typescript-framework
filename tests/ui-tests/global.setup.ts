@@ -1,5 +1,5 @@
 import { expect } from '@playwright/test'
-import {test} from '../fixtures/common-fixtures'
+import {test} from '../../fixtures/common-fixtures'
 
 test('Global Setup for Auto login', async({page, loginPage, commonUtils, dashboardPage})=> {
 
