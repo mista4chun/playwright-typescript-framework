@@ -20,6 +20,7 @@ jobs:
     - name: Run Playwright tests
       run: npx playwright test
       env:
+        ENV_FILE: demo
         SECRET_KEY: ${{ secrets.SECRET_KEY }}
     - uses: actions/upload-artifact@v4
       if: ${{ !cancelled() }}
